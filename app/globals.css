@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1020;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-gray-900;
+}
+
+a.btn {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-md bg-primary text-white hover:bg-blue-600 transition;
+}
+
+input.input, select.input, textarea.input {
+  @apply border rounded-md px-3 py-2 w-full border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+}
+
+.badge-gray { @apply bg-gray-100 text-gray-800; }
+.badge-green { @apply bg-green-100 text-green-800; }
+.badge-yellow { @apply bg-yellow-100 text-yellow-800; }
+.badge-red { @apply bg-red-100 text-red-800; }
